@@ -1,0 +1,141 @@
+:root {
+  --main-bg-color: brown;
+  font-size: clamp(0.9375rem, 0.9119rem + 0.1136vw, 1rem);
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+a{
+    text-decoration: none; /* remove o sublinhado dos links */
+    color: black; /* altera a cor de todos os links das páginas */
+}
+
+/*topo*/
+
+ header {
+  padding: 3vw 10vw 3vw 10vw;
+ }
+
+header nav {
+  display : flex;
+
+justify-content :space-between}
+
+header nav h1 {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+header nav ul {
+  display: flex;
+}
+header nav ul li {
+  padding: 8px 8px 8px 8px;
+}
+header nav ul li.atual a {
+   color: #FB2E86;
+}
+ section.banner{
+  display: flex;
+  background-color: #F2F0FF;
+  padding-left: 3vw 10vw 3vw 10lvw;
+ } 
+section.banner div p.destaque{
+  color: #FB2E86;
+  padding: 10px 5px ;
+  margin: 5px 5px;
+}
+section.banner div h1 {
+  font-weight: bold;
+  padding: 5px 5px;
+  
+  font-size: 2rem;
+
+}
+section.banner div p {
+  padding: 5px 5px;
+  margin: 5px 5px;
+  color: #8A8FB9;
+}
+section.banner div p button{
+  background-color: #FB2E86;
+  color: white;
+  border-radius: 5px;
+  padding: 4px;
+}
+section.banner div.imagem{
+  width: 30%;
+  margin: 0 0 0 10%;
+
+}
+section.produtos {
+  padding: 3vw 10vw 3vw 10vw;
+}
+section.produtos h2{
+  text-align: center;
+  color: #1A0B5B;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 8px;
+}
+section.produtos ul{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+section.produtos ul li {
+  width: 30;
+}
+section.produtos ul li p {
+  background-color: #F7F7F7;
+  text-align: center;
+}
+section.produtos ul li h3 {
+  color: #1A0B5B;
+}
+section.invite {
+  padding: 4vw 30vw;
+  background: url(../src/images/back-section-update.png);
+  background-position: center;
+  text-align: center;
+
+}
+section.invite h2 {
+  font-size: 1.5rem;
+  color: #151875;
+  font-weight: bold;
+
+}
+section.invite p button {
+  
+  background-color:#FB2E86;
+    color: white;
+  border-radius: 5px;
+  padding: 5px 5px;
+  margin: 5px 5px;
+}
+ footer{
+  display: flex;
+  justify-content: space-between;
+  padding: 3vw 10vw;
+  background-color: #F2F0FF;
+ }
+ footer div h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+
+ }
+ footer div p {
+  color: #8A8FB9;
+  margin: 5px 5px;
+  padding: 5px 5px;
+     
+ }
+ footer div h3 {
+  font-weight: bold;
+  font-size: 1.5rem;
+ }
+ footer nav ul li a   {
+  color: #8A8FB9;
+  padding: 5px 5px;
+  
+ }
+
+
